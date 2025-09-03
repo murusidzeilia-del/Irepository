@@ -1,0 +1,23 @@
+.sq{
+    height:50px;
+    width:50px;
+}
+#i{
+    background-image: url(img/i.webp);
+}
+#sql{
+    background-image: url(img/sql.webp);
+}
+#f{
+    background-image: url(img/f.webp);
+}
+#y{
+    background-image: url(img/yandex.webp) ;
+}
+#c{
+    background-image: url(img/codewar.webp);
+}
+#d{
+    left:auto;
+    top:50vh;
+}

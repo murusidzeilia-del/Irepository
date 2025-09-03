@@ -1,0 +1,39 @@
+@font-face {
+    font-family: "Savate-VariableFont_wght.ttf" ;
+    src: url(Savate-VariableFont_wght.ttf);
+}
+form{
+    align-self: center;
+    background-color: rgb(79, 79, 79);
+    width:340px;
+    height:350px;
+    align-self: center;
+    border-radius: 12px;
+    border-bottom: 20px dotted rgb(255, 187, 0);
+    font-size: 0.7em;
+    color:aquamarine;
+    text-align: center;
+    padding:34px;
+}
+#in{
+    width:90px;
+    height: 24px;
+    background-color:rgb(255, 0, 85);
+    border: 2px double black;
+    align-self: center;
+
+}
+#i{
+    width: 100px;
+    height:70px;
+    align-self: center;
+
+}
+#b{
+    align-self: center;
+    font:Savate-VariableFont_wght;
+    font-size: 2.5em;
+    color: blueviolet;
+    background-color: aliceblue;
+    border: black;
+}
