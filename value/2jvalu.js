@@ -1,0 +1,22 @@
+//declaration let x;
+let y;
+//assigment x=100;
+y=30;
+console.log(y);
+document.getElementById("p").textContent=`@@@@`;
+//assigment x declaration
+let s=90;
+window.alert(s);
+let r=4.55;
+window.alert(r);
+window.alert(`It costs ${r}`);
+console.log(`It costs ${r}`);
+window.alert(`It costs $${r}`);
+console.log(`It costs $${r}`);
+console.log(typeof r);
+let f="LLOO";
+console.log(f);
+console.log(typeof f);
+let b=true;
+console.log(typeof b);
+document.getElementById("o").textContent=f;
