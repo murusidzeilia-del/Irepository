@@ -1,0 +1,3 @@
+As of v2.0, spaCy comes with neural network models that are implemented in our machine learning library, Thinc. For GPU support, we’ve been grateful to use the work of Chainer’s CuPy module, which provides a numpy-compatible interface for GPU arrays.
+
+spaCy can be installed for a CUDA-compatible GPU by specifying spacy[cuda], spacy[cuda102], spacy[cuda112], spacy[cuda113], etc. If you know your CUDA version, using the more explicit specifier allows CuPy to be installed via wheel, saving some compilation time. The specifiers should install cupy.
